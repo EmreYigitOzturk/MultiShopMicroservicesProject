@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{0DB14281-1599-41B0-B010-75F591BE719E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiShop.Catalog", "Services\Catalog\MultiShop.Catalog\MultiShop.Catalog.csproj", "{629B738A-4141-4BF2-A13D-87A3AC6DD3DA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Discount", "Discount", "{58F21088-1F1E-4CFE-829F-76A16F47A3BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiShop.Discount", "Services\Discount\MultiShop.Discount\MultiShop.Discount.csproj", "{46A7FC6E-83EA-4071-A889-CCABBB45A905}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{629B738A-4141-4BF2-A13D-87A3AC6DD3DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{629B738A-4141-4BF2-A13D-87A3AC6DD3DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{629B738A-4141-4BF2-A13D-87A3AC6DD3DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{629B738A-4141-4BF2-A13D-87A3AC6DD3DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46A7FC6E-83EA-4071-A889-CCABBB45A905}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46A7FC6E-83EA-4071-A889-CCABBB45A905}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46A7FC6E-83EA-4071-A889-CCABBB45A905}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46A7FC6E-83EA-4071-A889-CCABBB45A905}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0DB14281-1599-41B0-B010-75F591BE719E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{629B738A-4141-4BF2-A13D-87A3AC6DD3DA} = {0DB14281-1599-41B0-B010-75F591BE719E}
+		{58F21088-1F1E-4CFE-829F-76A16F47A3BA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{46A7FC6E-83EA-4071-A889-CCABBB45A905} = {58F21088-1F1E-4CFE-829F-76A16F47A3BA}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82A10DA4-08BD-42FD-B967-BA7E23DBEBE1}
+	EndGlobalSection
+EndGlobal
